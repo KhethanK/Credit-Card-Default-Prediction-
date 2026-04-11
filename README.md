@@ -115,8 +115,6 @@ credit-card-default-prediction/
 
 ## 📊 Results
 
-## 📊 Model Performance (Advanced Evaluation)
-
 Models were evaluated using ROC-AUC to handle class imbalance:
 
 - XGBoost achieved the highest ROC-AUC of **0.779**
@@ -191,8 +189,8 @@ Contributions are welcome. Feel free to fork the repo and submit a pull request.
 
 For queries or collaboration:
 
-* LinkedIn: [Your Profile]
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* LinkedIn: https://www.linkedin.com/in/khethan-kalluru-7723aa376/
+* Email: khethankalluru05@gmail.com
 
 ---
 
